@@ -1,0 +1,558 @@
+/* Shared admin presentation. Loaded only for /admin/ routes. */
+body.admin-page .admin-footer {
+    background: #0d425b;
+    padding: 30px 24px;
+}
+body.admin-page .admin-footer .footer-inner {
+    align-items: center;
+    gap: 20px;
+}
+body.admin-page .admin-footer .footer-inner strong {
+    font-size: 26px;
+}
+body.admin-page .admin-footer .footer-inner span {
+    color: #c4dfe3;
+    font-size: 14px;
+}
+body.admin-page .admin-footer small {
+    color: #c4dfe3;
+    font-size: 13px;
+}
+
+/* Add and Edit Room share the same form presentation. */
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-intro h1 {
+    font-size: clamp(38px, 4vw, 48px);
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .admin-nav {
+    display: flex;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-form {
+    max-width: none;
+    gap: 0;
+    margin-bottom: 42px;
+    padding: 0;
+    overflow: hidden;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section {
+    min-width: 0;
+    margin: 0;
+    padding: 28px 34px 32px;
+    border: 0;
+    border-bottom: 1px solid #d9e8e9;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section:nth-of-type(even) {
+    background: #f4fafa;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin: 0 0 8px;
+    color: #123e54;
+    font:
+        500 26px/1.3 'Playfair Display', Georgia, serif;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section legend span {
+    display: inline-grid;
+    width: 33px;
+    height: 33px;
+    margin-right: 10px;
+    place-items: center;
+    border-radius: 10px;
+    background: #dff1f1;
+    color: #267b69;
+    vertical-align: middle;
+    font:
+        700 12px 'DM Sans', Arial, sans-serif;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-help {
+    display: block;
+    margin: 0;
+    color: #5c7883;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) p.add-room-help {
+    clear: both;
+    margin-bottom: 22px;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facilities {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 23px;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facilities[hidden] {
+    display: none;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facility {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 54px;
+    padding: 12px 15px;
+    border: 1px solid #c9dfe2;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facility:hover {
+    border-color: #58a6af;
+    background: #f5fbfb;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facility:has(:checked) {
+    border-color: #3b9d96;
+    background: #eaf7f3;
+    color: #17624f;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facility input {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    accent-color: #167f7a;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-image-picker {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 26px;
+    align-items: center;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-image-preview {
+    width: 100%;
+    height: 160px;
+    border: 1px solid #d0e2e4;
+    border-radius: 13px;
+    object-fit: cover;
+    background: #edf6f6;
+}
+body.admin-page:is(.page-add-room, .page-edit-room) .add-room-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    padding: 26px 34px;
+}
+@media (max-width: 850px) {
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facilities {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-image-picker {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+@media (max-width: 620px) {
+    body.admin-page .admin-footer .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section {
+        padding: 24px 19px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-section legend {
+        font-size: 24px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-facilities {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 9px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-image-picker {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-image-preview {
+        height: 190px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-actions {
+        padding: 22px 19px;
+    }
+    body.admin-page:is(.page-add-room, .page-edit-room) .add-room-actions .button {
+        flex: 1 1 130px;
+    }
+}
+
+body.admin-page {
+    color: #123e54;
+    background: linear-gradient(180deg, #edf6f7, #fffdf8 650px);
+    font-size: 16px;
+    line-height: 1.65;
+}
+body.admin-page .site-header {
+    height: 88px;
+    background: #0d425b;
+    border-bottom: 1px solid #ffffff20;
+}
+body.admin-page .brand {
+    color: #fff;
+    font-size: 18px;
+}
+body.admin-page .brand small {
+    color: #c6dce1;
+    font-size: 11px;
+}
+body.admin-page .brand-mark {
+    background: #29d3dd;
+    color: #082f46;
+    border-color: #8deef0;
+}
+body.admin-page .main-nav {
+    gap: 26px;
+    font-size: 15px;
+    font-weight: 600;
+}
+body.admin-page .main-nav a {
+    color: #effbfc;
+    transition:
+        color .18s, background-color .18s;
+}
+body.admin-page .main-nav a:hover {
+    color: #8deef0;
+}
+body.admin-page .main-nav a[aria-current="page"] {
+    color: #8deef0;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+body.admin-page .main-nav .nav-cta {
+    min-height: 46px;
+    padding: 10px 21px;
+    border: 1px solid #29d3dd;
+    border-radius: 999px;
+    background: #29d3dd;
+    color: #082f46;
+}
+body.admin-page .main-nav .nav-cta:hover {
+    background: #83ebef;
+    color: #082f46;
+}
+body.admin-page .nav-toggle {
+    color: #fff;
+    min-width: 46px;
+    min-height: 46px;
+    cursor: pointer;
+}
+body.admin-page :is(a, button, input, select, textarea, .table-wrap):focus-visible {
+    outline: 3px solid #08728a;
+    outline-offset: 3px;
+}
+body.admin-page .site-header :focus-visible {
+    outline-color: #9af2df;
+}
+body.admin-page .page-intro {
+    max-width: 850px;
+    padding: 40px 0 22px;
+}
+body.admin-page .page-intro h1 {
+    margin: 10px 0 12px;
+    font-size: clamp(38px, 4vw, 50px);
+    line-height: 1.15;
+}
+body.admin-page .page-intro p {
+    max-width: 690px;
+    margin-bottom: 0;
+    font-size: 16px;
+    color: #526f79;
+}
+body.admin-page .eyebrow {
+    font-size: 12px;
+    letter-spacing: .14em;
+    color: #267b69;
+}
+body.admin-page .admin-page-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0 0 24px;
+}
+body.admin-page .admin-page-actions .muted {
+    font-size: 15px;
+}
+body.admin-page .button {
+    min-height: 46px;
+    padding: 10px 19px;
+    font-size: 15px;
+    line-height: 1.5;
+    border-radius: 999px;
+}
+body.admin-page .button-outline {
+    background: #fff;
+    border-color: #adcdd1;
+    color: #174f61;
+}
+body.admin-page .button-outline:hover {
+    background: #e6f4f5;
+    color: #0d425b;
+    border-color: #5295a3;
+}
+body.admin-page .admin-nav {
+    width: fit-content;
+    margin: 0 0 22px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+body.admin-page .admin-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 7px 0;
+    font-size: 15px;
+    color: #17624f;
+}
+body.admin-page .table-wrap {
+    max-width: 100%;
+    border: 1px solid #d0e2e4;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 32px #123e5410;
+}
+body.admin-page table {
+    font-size: 15px;
+}
+body.admin-page th {
+    padding: 17px 18px;
+    background: #e5f2f4;
+    font-size: 13px;
+    letter-spacing: .06em;
+    color: #174f61;
+}
+body.admin-page td {
+    padding: 20px 18px;
+    color: #365d69;
+    line-height: 1.7;
+    vertical-align: middle;
+}
+body.admin-page td small {
+    font-size: 13px;
+}
+body.admin-page tbody tr:last-child td {
+    border-bottom: 0;
+}
+body.admin-page tbody tr:hover {
+    background: #f4faf9;
+}
+body.admin-page .admin-room-name {
+    color: #123e54;
+    font-weight: 600;
+    font-size: 17px;
+}
+body.admin-page .table-actions {
+    gap: 10px;
+}
+body.admin-page .table-actions a {
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid #c5dfe2;
+    border-radius: 999px;
+    font-size: 15px;
+    color: #174f61;
+}
+body.admin-page .table-actions a:hover {
+    background: #dff2f3;
+}
+body.admin-page .table-actions button {
+    font-size: 14px;
+}
+body.admin-page .status {
+    padding: 6px 13px;
+    font-size: 12px;
+    letter-spacing: .04em;
+}
+body.admin-page .form-card {
+    max-width: 940px;
+    padding: clamp(22px, 4vw, 36px);
+    border-radius: 18px;
+}
+body.admin-page .form-stack label {
+    gap: 8px;
+    font-size: 15px;
+}
+body.admin-page .form-stack :is(input, select, textarea) {
+    font-size: 16px;
+    min-height: 50px;
+    padding: 11px 13px;
+    border-radius: 9px;
+}
+body.admin-page .form-stack textarea {
+    min-height: 110px;
+}
+body.admin-page .admin-form-grid {
+    gap: 23px 22px;
+}
+body.admin-page .notice {
+    font-size: 15px;
+}
+body.admin-page .site-footer {
+    margin-top: 24px;
+}
+body.admin-page .site-footer .footer-inner {
+    font-size: 14px;
+}
+
+/* Refine the existing dashboard, preserving its composition. */
+body.admin-page.page-dashboard .dashboard-welcome h1 {
+    font-size: clamp(38px, 4vw, 52px);
+}
+body.admin-page.page-dashboard .dashboard-welcome p {
+    font-size: 16px;
+}
+body.admin-page.page-dashboard .dashboard-section-heading h2 {
+    font-size: 32px;
+}
+body.admin-page.page-dashboard .dashboard-action {
+    padding: 21px;
+    min-height: 108px;
+}
+body.admin-page.page-dashboard .dashboard-action strong {
+    font-size: 18px;
+}
+body.admin-page.page-dashboard .dashboard-action small {
+    font-size: 14px;
+    line-height: 1.5;
+}
+body.admin-page.page-dashboard .dashboard-action-icon {
+    font-size: 12px;
+}
+body.admin-page.page-dashboard .stat-card {
+    padding: 23px;
+    min-height: 146px;
+}
+body.admin-page.page-dashboard .stat-card small {
+    max-width: none;
+    padding-right: 38px;
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: .06em;
+}
+body.admin-page.page-dashboard .stat-card strong {
+    margin-top: 16px;
+    font-size: 32px;
+}
+body.admin-page.page-dashboard .dashboard-all-link {
+    max-width: none;
+    font-size: 15px;
+}
+body.admin-page.page-dashboard .dashboard-section-heading .dashboard-all-link {
+    max-width: none;
+    font-size: 15px;
+}
+body.admin-page.page-dashboard .stat-card.is-revenue .stat-icon {
+    width: fit-content;
+}
+body.admin-page.page-dashboard .dashboard-table {
+    font-size: 15px;
+}
+body.admin-page.page-dashboard .dashboard-table td small {
+    font-size: 13px;
+}
+body.admin-page.page-dashboard .dashboard-table th {
+    font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+    body.admin-page .nav-toggle {
+        display: block;
+    }
+    body.admin-page .main-nav {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        padding: 16px 24px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: #0d425b;
+        box-shadow: 0 16px 28px #123e5420;
+    }
+    body.admin-page .main-nav.is-open {
+        display: flex;
+    }
+    body.admin-page .main-nav a {
+        min-height: 48px;
+        padding: 11px 12px;
+        border-bottom: 1px solid #ffffff20;
+    }
+    body.admin-page .main-nav .nav-cta {
+        align-self: flex-start;
+        margin-top: 12px;
+        padding: 10px 21px;
+    }
+    body.admin-page.page-dashboard .dashboard-action {
+        padding: 18px;
+    }
+}
+@media (max-width: 620px) {
+    body.admin-page .site-header {
+        height: 76px;
+    }
+    body.admin-page .brand {
+        font-size: 17px;
+    }
+    body.admin-page .page-intro {
+        padding-top: 28px;
+    }
+    body.admin-page .page-intro h1 {
+        font-size: 38px;
+    }
+    body.admin-page .admin-page-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+    body.admin-page .table-wrap {
+        width: 100%;
+    }
+    body.admin-page table {
+        min-width: 780px;
+    }
+    body.admin-page .admin-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    body.admin-page .form-card {
+        padding: 22px 18px;
+    }
+    body.admin-page.page-dashboard .dashboard-welcome h1 {
+        font-size: 38px;
+    }
+    body.admin-page.page-dashboard .dashboard-welcome p {
+        font-size: 15px;
+    }
+    body.admin-page.page-dashboard .dashboard-section-heading h2 {
+        font-size: 29px;
+    }
+    body.admin-page.page-dashboard .dashboard-section-heading:has(.dashboard-all-link) {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+    body.admin-page.page-dashboard .stat-card {
+        min-height: 142px;
+        padding: 17px 14px;
+    }
+    body.admin-page.page-dashboard .stat-card small {
+        padding-right: 0;
+        font-size: 11px;
+    }
+    body.admin-page.page-dashboard .stat-icon {
+        float: none;
+        margin-bottom: 10px;
+        width: fit-content;
+    }
+    body.admin-page.page-dashboard .stat-card strong {
+        font-size: 28px;
+    }
+    body.admin-page.page-dashboard .dashboard-table {
+        min-width: 780px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    body.admin-page .main-nav a {
+        transition: none;
+    }
+}

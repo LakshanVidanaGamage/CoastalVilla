@@ -1,0 +1,15 @@
+Options -Indexes
+
+# Protect environment and sensitive files
+<FilesMatch "(?i)^(\.env(\..*)?|\.gitignore|.*\.sql)$">
+    Require all denied
+</FilesMatch>
+
+# Block access to Git repository files
+RedirectMatch 403 "(?i)(^|/)\.git(/|$)"
+RedirectMatch 403 "(?i)(^|/)(backup[^/]*|[^/]*backups?|\.audit-private)(/|$)"
+
+# Keep local logs, editor copies and private key material off the web.
+<FilesMatch "(?i)\.(log|bak|old|tmp|dump|zip|gz|7z|rar|pem|key|p12|pfx)$">
+    Require all denied
+</FilesMatch>

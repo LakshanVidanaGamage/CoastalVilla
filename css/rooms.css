@@ -1,0 +1,352 @@
+/* Rooms catalogue only. */
+body.page-rooms {
+    background: #f8f7f1;
+}
+body.page-rooms .site-header {
+    box-shadow: none;
+    background: linear-gradient(110deg,#123e54,#0d425b);
+    border-bottom: 1px solid #ffffff16;
+}
+body.page-rooms .brand-mark {
+    background: #163f37;
+    border-color: #d4b47f;
+}
+body.page-rooms .main-nav {
+    gap: 28px;
+    font-size: 13px;
+    font-weight: 600;
+}
+body.page-rooms .main-nav a {
+    color: white;
+    transition:
+        color .18s,background-color .18s;
+}
+body.page-rooms .main-nav a:hover {
+    color: #9af2df;
+}
+body.page-rooms .main-nav a[aria-current=page] {
+    color: #9af2df;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 7px;
+}
+/* Match the approved Home Register button exactly. */
+body.page-rooms .main-nav .nav-cta {
+    background: var(--sea);
+    color: #fff;
+    border-radius: 6px;
+    padding: 7px 16px;
+}
+body.page-rooms .main-nav .nav-cta:hover {
+    background: var(--sea-dark);
+    color: #fff;
+}
+body.page-rooms .site-header :focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+@media (max-width:850px) {
+    body.page-rooms .nav-toggle {
+        display: block;
+    }
+    body.page-rooms .main-nav {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        padding: 15px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: #123e54;
+    }
+    body.page-rooms .main-nav.is-open {
+        display: flex;
+    }
+    body.page-rooms .main-nav a {
+        padding: 7px 16px;
+        min-height: 44px;
+    }
+}
+.page-rooms .coastal-catalogue {
+    padding: 28px 0 50px;
+}
+.coastal-catalogue .catalogue-intro {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    padding: 32px 42px;
+    background: #123e54;
+    color: white;
+}
+.coastal-catalogue .catalogue-intro > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 54%;
+}
+.coastal-catalogue .catalogue-intro::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,#082f46eb,#082f4694 48%,#082f4610);
+}
+.coastal-catalogue .catalogue-intro > div {
+    position: relative;
+    z-index: 1;
+    max-width: 560px;
+}
+.coastal-catalogue .catalogue-intro .eyebrow {
+    color: #c1f0e4;
+}
+.coastal-catalogue .catalogue-intro h1 {
+    font:
+        400 clamp(38px,4.3vw,60px)/1.05 'Playfair Display',Georgia,serif;
+    letter-spacing: -.035em;
+    margin: 14px 0;
+    color: white;
+}
+.coastal-catalogue .catalogue-intro h1 em {
+    color: #9af2df;
+    font-weight: 400;
+}
+.coastal-catalogue .catalogue-intro p {
+    max-width: 48ch;
+    font-size: 13px;
+    line-height: 1.75;
+    margin: 0;
+    color: #f1f8f5;
+}
+.coastal-catalogue .catalogue-filters {
+    margin: 22px 0 34px;
+}
+.page-rooms .coastal-catalogue .filter-bar {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr)) auto auto;
+    gap: 14px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #d7e5df;
+    border-radius: 14px;
+    margin: 0;
+    box-shadow: 0 6px 24px #123e5406;
+}
+.coastal-catalogue .filter-bar label {
+    color: #123e54;
+    font-size: 11px;
+    font-weight: 600;
+}
+.coastal-catalogue .filter-bar :is(input,select) {
+    background: #f6faf9;
+    font-size: 13px;
+    border-radius: 7px;
+}
+.page-rooms .coastal-catalogue .button {
+    background: #29d3dd;
+    border-color: #29d3dd;
+    color: #082f46;
+    min-height: 46px;
+    padding: 11px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    gap: 8px;
+}
+.page-rooms .coastal-catalogue .button:hover {
+    background: #80e9ec;
+    border-color: #80e9ec;
+}
+.coastal-catalogue .filter-bar .text-link {
+    color: #286958;
+    font-size: 12px;
+}
+.coastal-catalogue .catalogue-results-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.coastal-catalogue .catalogue-results-heading h2 {
+    margin: 0;
+    font:
+        400 clamp(28px,3vw,38px) 'Playfair Display',Georgia,serif;
+    color: #123e54;
+}
+.coastal-catalogue .catalogue-results-heading h2 em {
+    color: #286958;
+}
+.coastal-catalogue .catalogue-results-heading p {
+    margin: 0;
+    font-size: 12px;
+    color: #526b70;
+}
+.coastal-catalogue .room-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 26px;
+}
+.coastal-catalogue .room-card {
+    border: 1px solid #dbe7e1;
+    border-radius: 16px;
+    padding: 8px;
+    background: #fff;
+    box-shadow: 0 7px 22px #123e5407;
+}
+.coastal-catalogue .room-image {
+    aspect-ratio: 1.5;
+    height: auto;
+    border-radius: 11px;
+}
+.coastal-catalogue .room-image img {
+    object-fit: cover;
+}
+.coastal-catalogue .room-type {
+    top: 12px;
+    left: 12px;
+    border-radius: 999px;
+    background: #faf8f1ed;
+    color: #174c43;
+    padding: 5px 12px;
+    font-size: 9px;
+}
+.coastal-catalogue .room-card-body {
+    padding: 20px 15px 15px;
+}
+.coastal-catalogue .room-title h2 {
+    font:
+        400 28px/1.15 'Playfair Display',Georgia,serif;
+    color: #123e54;
+    margin: 0;
+}
+.coastal-catalogue .catalogue-capacity {
+    display: block;
+    color: #286958;
+    font-size: 11px;
+    margin-top: 8px;
+}
+.coastal-catalogue .room-card-body .catalogue-description {
+    margin: 14px 0;
+    min-height: 0;
+    color: #526b70;
+    font-size: 13px;
+    line-height: 1.7;
+}
+.coastal-catalogue .room-card-body .facilities {
+    padding-left: 12px;
+    border-left: 2px solid #b3daca;
+    margin: 0 0 20px;
+    font-size: 11px;
+    color: #476658;
+    line-height: 1.8;
+}
+.coastal-catalogue .catalogue-card-end {
+    margin-top: auto;
+    border-top: 1px solid #e0e9e2;
+    padding-top: 16px;
+}
+.coastal-catalogue .catalogue-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    margin: 0 0 14px;
+}
+.coastal-catalogue .catalogue-price strong {
+    font-size: 19px;
+    font-weight: 600;
+    color: #123e54;
+}
+.coastal-catalogue .catalogue-price > span {
+    color: #526b70;
+    font-size: 11px;
+}
+.coastal-catalogue .catalogue-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.page-rooms .coastal-catalogue .button-outline {
+    background: white;
+    border-color: #a8c8c5;
+    color: #17596a;
+}
+.page-rooms .coastal-catalogue .button-outline:hover {
+    background: #eaf5f3;
+    border-color: #649d93;
+}
+.coastal-catalogue .empty-state {
+    padding: 50px 24px;
+    border-radius: 18px;
+    background: #edf7f8;
+}
+.coastal-catalogue .empty-state h2 {
+    font:
+        400 32px 'Playfair Display',Georgia,serif;
+}
+.page-rooms .coastal-catalogue :focus-visible {
+    outline: 3px solid #087c92;
+    outline-offset: 3px;
+}
+.coastal-catalogue .room-image:focus-visible {
+    outline-offset: -4px;
+}
+@media (max-width:1000px) {
+    .coastal-catalogue .room-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 22px;
+    }
+    .page-rooms .coastal-catalogue .filter-bar {
+        grid-template-columns: repeat(4,minmax(0,1fr));
+    }
+}
+@media (max-width:620px) {
+    .page-rooms .coastal-catalogue {
+        padding-top: 16px;
+    }
+    .coastal-catalogue .catalogue-intro {
+        min-height: 260px;
+        padding: 26px 24px;
+        border-radius: 16px;
+    }
+    .coastal-catalogue .catalogue-intro::after {
+        background: linear-gradient(90deg,#082f46de,#082f4680);
+    }
+    .coastal-catalogue .catalogue-intro .eyebrow {
+        font-size: 8px;
+    }
+    .coastal-catalogue .catalogue-intro p {
+        font-size: 12px;
+    }
+    .page-rooms .coastal-catalogue .filter-bar {
+        grid-template-columns: minmax(0,1fr);
+        padding: 18px;
+        gap: 12px;
+    }
+    .coastal-catalogue .filter-bar label {
+        display: block;
+    }
+    .coastal-catalogue .filter-bar :is(input,select) {
+        margin-top: 5px;
+    }
+    .coastal-catalogue .catalogue-filters {
+        margin: 18px 0 28px;
+    }
+    .coastal-catalogue .room-grid {
+        grid-template-columns: minmax(0,1fr);
+        gap: 22px;
+    }
+    .coastal-catalogue .catalogue-results-heading h2 {
+        font-size: 28px;
+    }
+    .coastal-catalogue .catalogue-results-heading p {
+        font-size: 11px;
+    }
+}
+@media (prefers-reduced-motion:reduce) {
+    .coastal-catalogue .room-image img {
+        transition: none;
+    }
+}

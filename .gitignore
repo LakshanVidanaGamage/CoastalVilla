@@ -1,0 +1,49 @@
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# VS Code local settings
+.vscode/
+
+# Temporary files and caches
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+.DS_Store
+Thumbs.db
+
+# Screenshots and testing evidence
+screenshots/
+
+# Reports and generated documents
+Project_Report.pdf
+*.zip
+
+# Backups
+backup/
+backups/
+*backup*/
+*.sql
+!db_structure.sql
+*.sql.*
+*.dump
+*.gz
+*.7z
+*.rar
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local audit fixtures and reports
+.audit-private/
+
+# Dependencies and local databases
+node_modules/
+vendor/
+*.sqlite
+*.sqlite3

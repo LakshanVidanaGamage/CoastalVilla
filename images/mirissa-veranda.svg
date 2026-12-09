@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" role="img" aria-labelledby="title">
+  <title id="title">Illustrated veranda above a palm-lined cove on Sri Lanka’s south coast</title>
+  <defs>
+    <linearGradient id="sky" x2=".22" y2="1"><stop stop-color="#efb599"/><stop offset="1" stop-color="#ffebc3"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#81bbb1"/><stop offset="1" stop-color="#32787c"/></linearGradient>
+    <pattern id="tiles" width="22" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)"><rect width="22" height="13" fill="#b46345"/><path d="M0 1h22M2 1v6m10 0v6" fill="none" stroke="#873f32" stroke-width="2"/></pattern>
+    <pattern id="water" width="140" height="43" patternUnits="userSpaceOnUse"><path d="M4 8q24 3 49 0m20 21q20-2 35 0m13-11h14" fill="none" stroke="#c4dfc8" stroke-width="2" opacity=".6"/></pattern>
+    <g id="frond"><path d="M0 0Q48-70 149-38Q93-52 38-7Z" fill="#224f44"/><path d="M19-16q15-44 34-42l-13 29 19-30 12 1-14 24 23-26 14 4-15 21 22-21 18 7-17 17 22-15 25 10Q66-37 15-6Z" fill="#326354"/></g>
+    <g id="palm"><path d="M0 8Q23 146-26 333l17 2Q44 137 7 5Z" fill="#504d37"/><path d="M2 9Q30 129-18 334" fill="none" stroke="#a38759" stroke-width="3"/>
+    <use href="#frond"/><use href="#frond" transform="scale(-1 1) rotate(9)"/><use href="#frond" transform="rotate(34) scale(.98 1)"/><use href="#frond" transform="scale(-1 1) rotate(52)"/><use href="#frond" transform="rotate(-35) scale(.82)"/><use href="#frond" transform="rotate(72) scale(.8)"/></g>
+  </defs>
+  <rect width="920" height="640" fill="url(#sky)"/><circle cx="623" cy="165" r="66" fill="#fff0c4"/>
+  <path d="M0 269q105-35 226-10t226 14q99-29 183-12t285-9v48H0Z" fill="#a7b8a0"/>
+  <path d="M0 280q175-14 389 0t531-3v363H0Z" fill="url(#sea)"/><path d="M0 284h920v356H0Z" fill="url(#water)"/>
+  <path d="M920 305q-127 5-194 35t-170 30q-139 4-211 55Q210 500 0 470v170h920Z" fill="#f3d5a1"/><path d="M920 304q-127 5-194 35t-170 30q-139 4-211 55Q210 500 0 470" stroke="#e8efcf" stroke-width="8" fill="none"/>
+  <path d="M920 307q-102-10-167 22l-55 25q45-6 90-18t132-8Z" fill="#537c67"/>
+  <use href="#palm" transform="translate(856 262) scale(.19)"/><use href="#palm" transform="translate(837 279) scale(.14)"/>
+  <g fill="none" stroke="#765d4b" stroke-width="2.5" stroke-linecap="round"><path d="M445 125q8-2 13 5 5-10 15-10m23 16q5-1 9 3 4-7 11-7"/></g>
+  <path d="m64 392 244-46 181 59v117L71 567Z" fill="#e6c298"/><path d="m308 346 181 59v117l-181-59Z" fill="#b89973"/><path d="m32 404 74-104 194-38 101 40 104 103-190-47Z" fill="url(#tiles)"/><path d="m30 401 282-46 193 48v8l-193-46-281 45Z" fill="#744a37"/>
+  <path d="m93 414 184-32v104l-184 34Z" fill="#655846"/><g fill="#d3ac78"><path d="m104 413 9-2v105l-9 2zm68-12 9-2v105l-9 2zm83-14 9-2v103l-9 2z"/></g>
+  <path d="m40 466 279-52 197 54-266 61Z" fill="#b47c51"/><path d="m43 468 276-52 200 54" fill="none" stroke="#795638" stroke-width="6"/>
+  <g fill="#f6d5a8"><path d="m54 470 9-2v77l-9 1zm128-24 9-2v79l-9 2zm132-25 10 2v78l-10-2zm183 48 8 2v79l-8-2z"/></g>
+  <path d="m22 551 299-61 206 61-289 77Z" fill="#c3a077"/><path d="m22 551 299-61 206 61" fill="none" stroke="#f0cd9e" stroke-width="6"/>
+  <use href="#palm" transform="translate(25 114) rotate(-9) scale(1.15)"/><use href="#palm" transform="translate(829 89) rotate(9) scale(1.49)"/>
+  <path d="M0 582q144-69 274-29t292-11q154-47 354-12v110H0Z" fill="#47715b"/><path d="M0 610q170-59 267-25t304-6q160-46 349-19v80H0Z" fill="#2b584d"/>
+  <g fill="none" stroke="#74917a" stroke-width="2"><path d="m45 607 41-14m21-5 30-7m451 4 39-12m19-2 32-8m-352 51 42-6m461-31 25 3"/></g>
+</svg>
